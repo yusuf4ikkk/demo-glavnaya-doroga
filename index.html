@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data: https://images.unsplash.com; frame-src https://maps.google.com https://www.google.com; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Автошкола Главная дорога, Бишкек</title>
+<meta name="description" content="Автошкола «Главная дорога» в Бишкеке: категории B и C / BC, теория, вождение на механике и автомате, автосимулятор, сопровождение на экзамене в ГАИ. Ул. Лермонтова, 2. Ежедневно 10:00–20:00.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Автошкола «Главная дорога», Бишкек">
+<meta property="og:description" content="Категории B и C / BC. Теория, практика на механике и автомате, симулятор, сопровождение на экзамене. Запись через WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1618941240535-234c3212e3e7?auto=format&fit=crop&w=1200&h=630&q=75">
+<meta name="theme-color" content="#121417">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121417'/%3E%3Crect x='16' y='16' width='32' height='32' transform='rotate(45 32 32)' fill='%23f5c518' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js")</script>
+<style>
+:root{
+  --asphalt:#121417;
+  --asphalt-2:#191c21;
+  --asphalt-3:#22262d;
+  --edge:#2e333b;
+  --yellow:#f5c518;
+  --yellow-2:#ffd84a;
+  --white:#f3f1ea;
+  --muted:#aab0ba;
+  --red:#ff5a4a;
+  --green:#3ddc84;
+  --display:"Oswald","Arial Narrow",sans-serif;
+  --body:"Golos Text",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+  --r:14px;
+  --wrap:1180px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--asphalt);color:var(--white);font:400 17px/1.6 var(--body);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+@supports (overflow:clip){body{overflow-x:clip}}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 20px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* subtle asphalt grain */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+main,header,footer{position:relative;z-index:1}
+
+
+/* ===== header ===== */
+.hdr{position:sticky;top:0;z-index:50;background:rgba(18,20,23,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
+.hdr .wrap{display:flex;align-items:center;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.brand svg{flex:none}
+.brand b{font:700 20px/1 var(--display);text-transform:uppercase;letter-spacing:.02em;display:block}
+.brand small{display:block;font:500 11px/1 var(--mono);color:var(--muted);letter-spacing:.12em;text-transform:uppercase;margin-top:5px}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{text-decoration:none;font-weight:500;font-size:15px;padding:10px 12px;border-radius:10px;color:#d9dbe0;transition:color .2s,background .2s}
+.nav a:hover{color:var(--yellow);background:rgba(255,255,255,.04)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:12px;border:0;cursor:pointer;text-decoration:none;font:600 15px/1 var(--body);letter-spacing:.01em;transition:transform .2s var(--ease),background .2s,box-shadow .2s,color .2s}
+.btn:active{transform:scale(.97)}
+.btn-y{background:var(--yellow);color:#15171a;box-shadow:0 10px 30px -10px rgba(245,197,24,.55)}
+.btn-y:hover{background:var(--yellow-2);transform:translateY(-2px)}
+.btn-o{background:rgba(255,255,255,.04);color:var(--white);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.28)}
+.btn-o:hover{box-shadow:inset 0 0 0 1.5px var(--yellow);color:var(--yellow)}
+.hdr .btn{min-height:44px;padding:0 18px;flex:none}
+.burger{display:none;width:44px;height:44px;border:0;background:rgba(255,255,255,.06);border-radius:12px;cursor:pointer;place-items:center;flex:none}
+.burger span{display:block;width:20px;height:2px;background:var(--white);position:relative;transition:transform .25s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--white);transition:transform .25s,top .25s}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.menu-open .burger span{background:transparent}
+.menu-open .burger span::before{top:0;transform:rotate(45deg)}
+.menu-open .burger span::after{top:0;transform:rotate(-45deg)}
+.mprog{position:absolute;left:0;right:0;bottom:-1px;height:3px;overflow:hidden;pointer-events:none}
+.mprog i{display:block;height:100%;transform-origin:0 50%;transform:scaleX(0);
+  background:repeating-linear-gradient(90deg,var(--yellow) 0 14px,transparent 14px 24px)}
+
+/* ===== road rail (desktop) ===== */
+.rail{position:fixed;left:0;top:0;bottom:0;width:58px;z-index:40;pointer-events:none;display:none;overflow:hidden;
+  background:linear-gradient(90deg,#0d0f11,#1a1d21 50%,#0d0f11);border-right:1px solid rgba(255,255,255,.05)}
+.rail::before,.rail::after{content:"";position:absolute;top:0;bottom:0;width:2px;background:rgba(255,255,255,.22)}
+.rail::before{left:8px}.rail::after{right:8px}
+.rail .dash{position:absolute;left:50%;top:-60px;width:4px;margin-left:-2px;height:calc(100% + 120px);
+  background:repeating-linear-gradient(180deg,var(--yellow) 0 26px,transparent 26px 48px);will-change:transform}
+.rail .car{position:absolute;left:50%;top:0;width:28px;margin-left:-14px;will-change:transform;filter:drop-shadow(0 -14px 12px rgba(255,236,170,.35))}
+.rail .km{position:absolute;left:0;right:0;bottom:14px;text-align:center;font:500 10px/1.3 var(--mono);color:var(--yellow);letter-spacing:.06em}
+@media (min-width:1300px){.rail{display:block}}
+
+/* ===== hero ===== */
+.hero{position:relative;min-height:calc(100svh - 68px);display:flex;align-items:center;overflow:hidden;isolation:isolate;padding:72px 0 120px}
+.hero-bg{position:absolute;inset:0;z-index:-3}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:60% 60%;transform:scale(1.12);filter:saturate(1.05)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;
+  background:linear-gradient(90deg,rgba(18,20,23,.96) 0%,rgba(18,20,23,.82) 42%,rgba(18,20,23,.35) 100%),linear-gradient(0deg,var(--asphalt) 0%,rgba(18,20,23,0) 40%)}
+.beam{position:absolute;z-index:-1;bottom:-10%;width:70vw;height:90%;opacity:0;pointer-events:none;mix-blend-mode:screen;
+  background:radial-gradient(ellipse at 50% 100%,rgba(255,240,190,.28),rgba(255,240,190,0) 62%)}
+.beam.l{left:18%;transform-origin:50% 100%;transform:rotate(-14deg) scaleY(.4)}
+.beam.r{left:40%;transform-origin:50% 100%;transform:rotate(14deg) scaleY(.4)}
+.hero .wrap{display:grid;grid-template-columns:1fr;gap:40px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:10px;font:500 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--yellow)}
+.kicker::before{content:"";width:28px;height:3px;background:repeating-linear-gradient(90deg,var(--yellow) 0 8px,transparent 8px 12px)}
+.hero h1{font:700 clamp(42px,9.2vw,92px)/.98 var(--display);text-transform:uppercase;letter-spacing:-.005em;margin:18px 0 22px}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .ln span{display:inline-block}
+.hero h1 em{font-style:normal;color:var(--yellow)}
+.lead{font-size:clamp(17px,2vw,20px);line-height:1.55;color:#d5d8de;max-width:560px;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:8px 14px;border-radius:999px;background:rgba(18,20,23,.6);border:1px solid rgba(255,255,255,.14);font-size:14px;font-weight:500;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);text-decoration:none}
+.stars{display:inline-flex;gap:2px;color:var(--yellow)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--muted);flex:none;position:relative}
+.open .dot{background:var(--green)}
+.open .dot::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid var(--green);opacity:0;animation:ping 2s infinite}
+.closed .dot{background:var(--red)}
+@keyframes ping{0%{transform:scale(.4);opacity:.9}100%{transform:scale(1.4);opacity:0}}
+/* route card */
+.route{background:rgba(25,28,33,.78);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:24px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);max-width:420px}
+.route h2{font:600 14px/1.2 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 18px}
+.route ol{list-style:none;margin:0;padding:0;position:relative}
+.route ol::before{content:"";position:absolute;left:15px;top:14px;bottom:14px;width:3px;background:repeating-linear-gradient(180deg,var(--yellow) 0 8px,transparent 8px 14px)}
+.route li{display:flex;gap:16px;align-items:center;padding:9px 0;position:relative}
+.route li b{flex:none;width:33px;height:33px;border-radius:50%;background:var(--asphalt);border:2px solid var(--yellow);display:grid;place-items:center;font:600 13px/1 var(--mono);color:var(--yellow);z-index:1}
+.route li:last-child b{background:var(--yellow);color:#15171a}
+.route li span{font-weight:600;font-size:16px;line-height:1.3}
+.route li small{display:block;color:var(--muted);font-weight:400;font-size:14px}
+.route .meta{display:flex;justify-content:space-between;gap:10px;margin-top:16px;padding-top:16px;border-top:1px dashed rgba(255,255,255,.16);font-size:14px;color:var(--muted)}
+.route .meta strong{display:block;color:var(--white);font:600 22px/1.2 var(--display)}
+@media (min-width:980px){.hero .wrap{grid-template-columns:1.35fr .85fr;gap:56px}.route{justify-self:end}}
+
+/* hero entrance */
+.js .hero h1 .ln span{transform:translateY(105%)}
+.js .hero .kicker,.js .hero .lead,.js .hero .cta,.js .hero .chips,.js .hero .route{opacity:0;transform:translateY(24px)}
+.loaded .hero-bg img{transform:scale(1);transition:transform 2.6s var(--ease)}
+.loaded .hero h1 .ln span{transform:none;transition:transform .9s var(--ease)}
+.loaded .hero h1 .ln:nth-child(2) span{transition-delay:.1s}
+.loaded .hero h1 .ln:nth-child(3) span{transition-delay:.2s}
+.loaded .hero .kicker,.loaded .hero .lead,.loaded .hero .cta,.loaded .hero .chips,.loaded .hero .route{opacity:1;transform:none;transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.loaded .hero .lead{transition-delay:.35s}.loaded .hero .cta{transition-delay:.45s}.loaded .hero .chips{transition-delay:.55s}.loaded .hero .route{transition-delay:.5s}
+.loaded .beam{animation:beam 1.6s .4s var(--ease) forwards}
+.loaded .beam.r{animation-delay:.55s}
+@keyframes beam{0%{opacity:0}35%{opacity:1}100%{opacity:.75;transform:rotate(var(--rot,0deg)) scaleY(1)}}
+.beam.l{--rot:-14deg}.beam.r{--rot:14deg}
+
+/* ===== marquee ===== */
+.marq{background:var(--yellow);color:#15171a;overflow:hidden;border-top:3px solid #15171a;border-bottom:3px solid #15171a;position:relative;z-index:2}
+.marq .track{display:flex;width:max-content;animation:marq 34s linear infinite}
+.marq ul{display:flex;list-style:none;margin:0;padding:0}
+.marq li{display:flex;align-items:center;gap:26px;padding:14px 13px;font:700 20px/1 var(--display);text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
+.marq li::after{content:"";width:34px;height:6px;background:#15171a;border-radius:1px}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* ===== sections ===== */
+section{position:relative}
+.sec{padding:96px 0}
+.sec-h{display:grid;gap:14px;margin-bottom:44px;max-width:760px}
+.km{font:500 12px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--yellow);display:flex;align-items:center;gap:12px}
+.km i{font-style:normal;display:inline-block;padding:6px 8px;border:1.5px solid var(--yellow);border-radius:4px}
+h2.t{font:700 clamp(34px,5.4vw,60px)/1.02 var(--display);text-transform:uppercase;margin:0;letter-spacing:-.003em}
+h2.t em{font-style:normal;color:var(--yellow)}
+.sec-h p{margin:0;color:var(--muted);font-size:18px;max-width:620px}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:1fr;gap:18px}
+@media (min-width:700px){.svc-grid{grid-template-columns:1fr 1fr}}
+@media (min-width:1040px){.svc-grid{grid-template-columns:repeat(3,1fr)}}
+.svc{background:var(--asphalt-2);border:1px solid var(--edge);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s var(--ease),border-color .35s,box-shadow .35s}
+.svc:hover{transform:translateY(-6px);border-color:rgba(245,197,24,.55);box-shadow:0 26px 50px -26px rgba(245,197,24,.3)}
+.svc figure{margin:0;position:relative;aspect-ratio:16/10;overflow:hidden;background:#0d0f11}
+.svc figure img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.svc:hover figure img{transform:scale(1.06)}
+.svc figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,20,23,0) 55%,rgba(25,28,33,.9))}
+.plate{position:absolute;left:14px;top:14px;z-index:1;display:inline-flex;align-items:center;gap:8px;background:var(--white);color:#15171a;border:2px solid #15171a;border-radius:6px;padding:5px 10px 5px 6px;font:600 14px/1 var(--mono);letter-spacing:.06em;box-shadow:0 6px 16px rgba(0,0,0,.35)}
+.plate::before{content:"KG";background:#d8232a;color:#fff;font-size:9px;padding:4px 3px;border-radius:2px;letter-spacing:0}
+.svc-b{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.svc h3{font:600 24px/1.15 var(--display);text-transform:uppercase;margin:0;letter-spacing:.01em}
+.svc p{margin:0;color:var(--muted);font-size:16px;flex:1}
+.svc .btn{align-self:flex-start;margin-top:8px;min-height:44px;padding:0 18px;font-size:14px}
+.svc .btn svg{transition:transform .25s}
+.svc .btn:hover svg{transform:translateX(4px)}
+
+/* why + about */
+.why{background:linear-gradient(180deg,var(--asphalt) 0%,var(--asphalt-2) 100%)}
+.why-grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media (min-width:640px){.why-grid{grid-template-columns:1fr 1fr}}
+@media (min-width:1040px){.why-grid{grid-template-columns:repeat(4,1fr)}}
+.why-i{padding:26px 22px;border-radius:18px;background:var(--asphalt-3);border:1px solid var(--edge);position:relative;overflow:hidden}
+.why-i::before{content:"";position:absolute;left:0;top:0;height:4px;width:100%;background:repeating-linear-gradient(90deg,var(--yellow) 0 18px,transparent 18px 30px);transform:scaleX(0);transform-origin:0 50%;transition:transform 1s var(--ease)}
+.why-i.in::before,.no-io .why-i::before{transform:scaleX(1)}
+.ico{width:54px;height:54px;border-radius:14px;background:rgba(245,197,24,.12);display:grid;place-items:center;color:var(--yellow);margin-bottom:18px}
+.why-i h3{font:600 22px/1.15 var(--display);text-transform:uppercase;margin:0 0 8px}
+.why-i p{margin:0;color:var(--muted);font-size:16px}
+.about{display:grid;grid-template-columns:1fr;gap:34px;align-items:center;margin-top:72px}
+@media (min-width:940px){.about{grid-template-columns:1fr 1fr;gap:60px}}
+.about-ph{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/3;background:#0d0f11}
+.about-ph img{width:100%;height:115%;object-fit:cover;will-change:transform}
+.about-ph::after{content:"";position:absolute;inset:0;border-radius:20px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.about-ph .tag{position:absolute;left:16px;bottom:16px;z-index:1;background:var(--yellow);color:#15171a;padding:10px 14px;border-radius:10px;font:600 15px/1.2 var(--body)}
+.about h3{font:700 clamp(30px,4.2vw,46px)/1.05 var(--display);text-transform:uppercase;margin:12px 0 16px}
+.about p{color:#cfd2d8;margin:0 0 14px}
+.spec{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:22px;border-top:1px solid var(--edge)}
+.spec div{padding:14px 0;border-bottom:1px solid var(--edge)}
+.spec div:nth-child(odd){padding-right:14px}
+.spec dt{font:500 11px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.spec dd{margin:4px 0 0;font:600 22px/1.2 var(--display);color:var(--white)}
+
+/* numbers */
+.nums{padding:0;background:var(--asphalt-2)}
+.nums-in{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--edge);border-bottom:1px solid var(--edge)}
+@media (min-width:900px){.nums-in{grid-template-columns:repeat(4,1fr)}}
+.num{padding:34px 18px;text-align:center;position:relative}
+.num+.num{border-left:1px solid var(--edge)}
+@media (max-width:899px){.num:nth-child(3){border-left:0}.num:nth-child(n+3){border-top:1px solid var(--edge)}}
+.num strong{display:block;font:700 clamp(46px,7vw,72px)/1 var(--display);color:var(--yellow);font-variant-numeric:tabular-nums}
+.num span{display:block;margin-top:8px;color:#cfd2d8;font-size:15px;line-height:1.35}
+
+/* steps route */
+.steps{position:relative}
+.steps-road{position:relative;display:grid;grid-template-columns:1fr;gap:30px;padding-left:58px}
+.steps-svg{position:absolute;left:0;top:0;width:44px;height:100%;overflow:visible}
+.step{position:relative;background:var(--asphalt-2);border:1px solid var(--edge);border-radius:18px;padding:24px}
+.step .pin{position:absolute;left:-58px;top:22px;width:44px;height:44px;border-radius:50%;background:var(--asphalt);border:3px solid var(--edge);display:grid;place-items:center;font:600 15px/1 var(--mono);color:var(--muted);transition:border-color .5s,color .5s,background .5s,box-shadow .5s}
+.step.lit .pin,.no-io .step .pin{border-color:var(--yellow);color:#15171a;background:var(--yellow);box-shadow:0 0 0 8px rgba(245,197,24,.14)}
+.step h3{font:600 24px/1.15 var(--display);text-transform:uppercase;margin:0 0 8px}
+.step p{margin:0;color:var(--muted)}
+.step .lbl{font:500 11px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--yellow);margin-bottom:10px;display:block}
+.hpath{display:none}
+@media (min-width:900px){
+  .steps-road{grid-template-columns:repeat(3,1fr);gap:26px;padding-left:0;padding-top:86px}
+  .steps-svg{display:none}
+  .hpath{display:block;position:absolute;left:0;right:0;top:0;height:70px;width:100%}
+  .step .pin{left:24px;top:-74px}
+}
+.finish{margin-top:34px;display:flex;align-items:center;gap:14px;color:var(--muted);font-size:15px}
+.finish svg{flex:none;color:var(--yellow)}
+
+/* sign quiz */
+.qz{background:linear-gradient(180deg,var(--asphalt) 0%,#15181c 100%)}
+.qz [hidden]{display:none!important}
+.qz-card{background:var(--asphalt-3);border:1px solid var(--edge);border-radius:22px;overflow:hidden;position:relative}
+.qz-road{position:relative;height:72px;background:linear-gradient(180deg,#0b0d0f,#16191d 50%,#0b0d0f);border-bottom:1px solid var(--edge);overflow:hidden}
+.qz-road::before,.qz-road::after{content:"";position:absolute;left:0;right:0;height:2px;background:rgba(255,255,255,.2)}
+.qz-road::before{top:9px}.qz-road::after{bottom:9px}
+.qz-lane{position:absolute;left:20px;right:20px;top:50%;height:4px;margin-top:-2px;overflow:hidden}
+.qz-lane-b,.qz-lane-f i{position:absolute;inset:0;background:repeating-linear-gradient(90deg,currentColor 0 18px,transparent 18px 30px)}
+.qz-lane-b{color:rgba(245,197,24,.22)}
+.qz-lane-f{position:absolute;inset:0;overflow:hidden;color:var(--yellow);transform:translateX(calc((var(--p,0) - 1) * 100%));transition:transform .8s var(--ease)}
+.qz-lane-f i{transform:translateX(calc((1 - var(--p,0)) * 100%));transition:transform .8s var(--ease)}
+.qz-st{position:absolute;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#0d0f11;border:2px solid #4a505a;left:calc(44px + (100% - 88px) * var(--k) / 6)}
+.qz-st.ok{background:var(--green);border-color:var(--green);animation:qzPop .45s var(--ease)}
+.qz-st.bad{background:var(--red);border-color:var(--red);animation:qzPop .45s var(--ease)}
+.qz-flag{position:absolute;right:6px;top:50%;margin-top:-13px;color:var(--yellow)}
+.qz-carpath{position:absolute;left:20px;right:68px;top:50%;height:26px;margin-top:-13px;transform:translateX(calc(var(--p,0) * 100%));transition:transform .8s var(--ease)}
+.qz-car{display:block;filter:drop-shadow(14px 0 10px rgba(255,236,170,.35))}
+@keyframes qzPop{0%{transform:scale(.3)}70%{transform:scale(1.25)}100%{transform:scale(1)}}
+.qz-body{display:grid;gap:24px;padding:22px 18px 26px}
+@media (min-width:600px){.qz-body{padding:30px}}
+@media (min-width:900px){.qz-body{grid-template-columns:minmax(260px,330px) 1fr;gap:40px;padding:36px;align-items:start}}
+.qz-stage{position:relative;margin:0;border-radius:18px;background:radial-gradient(circle at 50% 42%,rgba(245,197,24,.12),transparent 62%),#0d0f11;border:1px solid rgba(255,255,255,.06);display:grid;place-items:center;aspect-ratio:16/10;overflow:hidden}
+@media (min-width:900px){.qz-stage{aspect-ratio:1}}
+.qz-stage::after{content:"";position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(180deg,transparent,rgba(0,0,0,.35))}
+.qz-sign{width:min(52%,200px);height:auto;filter:drop-shadow(0 14px 22px rgba(0,0,0,.5));position:relative;z-index:1}
+@media (min-width:900px){.qz-sign{width:min(64%,220px)}}
+.qz-sign.on{animation:qzIn .55s var(--ease)}
+@keyframes qzIn{0%{opacity:0;transform:translateY(14px) rotate(-6deg) scale(.86)}100%{opacity:1;transform:none}}
+.qz-stage figcaption{position:absolute;left:12px;top:12px;z-index:2;font:500 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:6px 8px;border:1px solid rgba(255,255,255,.12);border-radius:6px;background:rgba(13,15,17,.7)}
+.qz-meta{display:flex;justify-content:space-between;align-items:center;gap:12px;font:500 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.qz-meta b{color:var(--yellow);font-weight:600}
+.qz-q h3{font:600 clamp(24px,3.2vw,32px)/1.12 var(--display);text-transform:uppercase;margin:12px 0 18px;outline:none}
+.qz-opts{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.qz-opt{width:100%;display:flex;align-items:center;gap:14px;min-height:58px;padding:10px 14px 10px 10px;border-radius:14px;background:var(--asphalt);border:1.5px solid #3a3f48;text-align:left;font-weight:600;font-size:16px;line-height:1.3;cursor:pointer;transition:border-color .2s,background-color .2s,transform .2s var(--ease),opacity .25s}
+.qz-opt:hover:not(:disabled){border-color:var(--yellow);transform:translateX(4px)}
+.qz-opt:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.qz-opt .l{flex:none;width:36px;height:36px;border-radius:9px;display:grid;place-items:center;background:rgba(245,197,24,.12);color:var(--yellow);font:600 14px/1 var(--mono)}
+.qz-opt .tx{flex:1;min-width:0}
+.qz-opt .mk{flex:none;width:26px;height:26px;opacity:0;transform:scale(.4);transition:opacity .25s,transform .3s var(--ease)}
+.qz-opt .mk path{display:none}
+.qz-opt:disabled{cursor:default}
+.qz-opt.dim{opacity:.5}
+.qz-opt.ok{border-color:var(--green);background:rgba(61,220,132,.1)}
+.qz-opt.ok .l{background:var(--green);color:#0d0f11}
+.qz-opt.ok .mk{opacity:1;transform:none;color:var(--green)}
+.qz-opt.ok .mk .y{display:block}
+.qz-opt.bad{border-color:var(--red);background:rgba(255,90,74,.1)}
+.qz-opt.bad .l{background:var(--red);color:#0d0f11}
+.qz-opt.bad .mk{opacity:1;transform:none;color:var(--red)}
+.qz-opt.bad .mk .n{display:block}
+.qz-fb{margin-top:16px;padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.03);border:1px dashed rgba(255,255,255,.16);animation:qzUp .4s var(--ease)}
+.qz-fb strong{display:block;font:600 18px/1.2 var(--display);text-transform:uppercase;letter-spacing:.02em;margin-bottom:6px}
+.qz-fb.ok strong{color:var(--green)}.qz-fb.bad strong{color:var(--red)}
+.qz-fb p{margin:0;color:#cfd2d8;font-size:16px;line-height:1.55}
+.qz-next{margin-top:16px}
+@keyframes qzUp{0%{opacity:0;transform:translateY(10px)}100%{opacity:1;transform:none}}
+.qz-res{padding:30px 18px 34px;display:grid;gap:22px;text-align:center;justify-items:center;animation:qzUp .5s var(--ease)}
+@media (min-width:600px){.qz-res{padding:44px 36px 48px}}
+.qz-res h3{outline:none;margin:0;font:700 clamp(30px,4.6vw,48px)/1.04 var(--display);text-transform:uppercase}
+.qz-res h3 em{font-style:normal;color:var(--yellow)}
+.qz-score{display:flex;align-items:baseline;gap:6px;font:700 clamp(64px,12vw,112px)/.9 var(--display);color:var(--yellow);font-variant-numeric:tabular-nums}
+.qz-score small{font-size:.4em;color:var(--muted)}
+.qz-res p{margin:0;color:#cfd2d8;max-width:560px;font-size:17px}
+.qz-dots{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.qz-dots span{width:30px;height:8px;border-radius:2px;background:#3a3f48}
+.qz-dots span.ok{background:var(--green)}.qz-dots span.bad{background:var(--red)}
+.qz-acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;width:100%}
+@media (max-width:600px){.qz-acts .btn{flex:1 1 100%}}
+.qz-note{font-size:14px!important;color:var(--muted)!important}
+
+/* booking */
+.book{background:radial-gradient(ellipse 80% 60% at 85% 0%,rgba(245,197,24,.10),transparent 60%),var(--asphalt-2)}
+.book-grid{display:grid;grid-template-columns:1fr;gap:40px}
+@media (min-width:980px){.book-grid{grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}}
+.book-aside ul{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:14px}
+.book-aside li{display:flex;gap:14px;align-items:flex-start;color:#cfd2d8}
+.book-aside li svg{flex:none;color:var(--yellow);margin-top:3px}
+.form{background:var(--asphalt-3);border:1px solid var(--edge);border-radius:22px;padding:26px 20px;display:grid;gap:18px;position:relative}
+@media (min-width:600px){.form{padding:34px}}
+.form h3{font:700 28px/1.1 var(--display);text-transform:uppercase;margin:0}
+.f{display:grid;gap:8px;min-width:0}
+.f label,.f .lab{font-weight:600;font-size:15px}
+.f input,.f select,.f textarea{width:100%;min-height:52px;padding:12px 16px;border-radius:12px;background:var(--asphalt);border:1.5px solid #3a3f48;font-size:16px;outline:none;transition:border-color .2s,box-shadow .2s}
+.f select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%23f5c518' stroke-width='2' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:42px}
+.f select option{background:#1b1e23}
+.f textarea{min-height:96px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--yellow);box-shadow:0 0 0 4px rgba(245,197,24,.16)}
+.f input::placeholder,.f textarea::placeholder{color:#8a909a}
+.row2{display:grid;grid-template-columns:1fr;gap:18px}
+@media (min-width:600px){.row2{grid-template-columns:1fr 1fr}}
+.seg{display:flex;gap:8px;flex-wrap:wrap;border:0;padding:0;margin:0;min-width:0}
+.seg legend{font-weight:600;font-size:15px;margin-bottom:8px;padding:0}
+.seg label{flex:1 1 0;min-width:0;position:relative;cursor:pointer}
+.seg input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.seg span{display:flex;align-items:center;justify-content:center;min-height:52px;padding:0 10px;border-radius:12px;border:1.5px solid #3a3f48;background:var(--asphalt);font:600 17px/1 var(--display);text-transform:uppercase;letter-spacing:.04em;transition:all .2s;text-align:center}
+.seg input:checked+span{background:var(--yellow);border-color:var(--yellow);color:#15171a}
+.seg input:focus-visible+span{box-shadow:0 0 0 4px rgba(245,197,24,.3)}
+.form .btn{width:100%;min-height:56px;font-size:16px}
+.form .note{margin:0;font-size:14px;color:var(--muted);text-align:center}
+.flash{animation:flash 1.2s var(--ease)}
+@keyframes flash{0%{box-shadow:0 0 0 0 rgba(245,197,24,.7)}100%{box-shadow:0 0 0 22px rgba(245,197,24,0)}}
+
+/* faq */
+.faq-list{display:grid;gap:12px;max-width:860px}
+.faq-list details{background:var(--asphalt-2);border:1px solid var(--edge);border-radius:16px;overflow:hidden;transition:border-color .25s}
+.faq-list details[open]{border-color:rgba(245,197,24,.5)}
+.faq-list summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 22px;font-weight:600;font-size:18px;min-height:44px}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary i{flex:none;width:32px;height:32px;border-radius:50%;border:1.5px solid var(--yellow);position:relative;transition:transform .3s var(--ease)}
+.faq-list summary i::before,.faq-list summary i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;margin:-1px 0 0 -6px;background:var(--yellow)}
+.faq-list summary i::after{transform:rotate(90deg)}
+.faq-list details[open] summary i{transform:rotate(45deg)}
+.faq-list details p{margin:0;padding:0 22px 22px;color:#cfd2d8}
+
+/* contacts */
+.ct-grid{display:grid;grid-template-columns:1fr;gap:22px}
+@media (min-width:980px){.ct-grid{grid-template-columns:1fr 1.1fr}}
+.ct-card{background:var(--asphalt-2);border:1px solid var(--edge);border-radius:20px;padding:26px 22px}
+.ct-row{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-bottom:1px dashed rgba(255,255,255,.12)}
+.ct-row:first-child{padding-top:0}
+.ct-row svg{flex:none;color:var(--yellow);margin-top:3px}
+.ct-row small{display:block;font:500 11px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.ct-row a,.ct-row span{font-weight:600;font-size:17px;text-decoration:none;overflow-wrap:anywhere}
+.ct-row a:hover{color:var(--yellow)}
+.hours{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px}
+.hours td{padding:9px 10px;border-bottom:1px solid rgba(255,255,255,.06)}
+.hours td:last-child{text-align:right;font-family:var(--mono);font-size:14px}
+.hours tr.today td{background:rgba(245,197,24,.12);color:var(--yellow);font-weight:600}
+.hours tr.today td:first-child{border-radius:8px 0 0 8px}.hours tr.today td:last-child{border-radius:0 8px 8px 0}
+.ct-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.map{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--edge);min-height:380px;background:#1b1e23}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) invert(.92) contrast(.9) brightness(.95)}
+.map .route-link{position:absolute;left:14px;bottom:14px;z-index:1}
+
+/* footer */
+.ftr{border-top:1px solid var(--edge);padding:48px 0 110px;background:#0e1013}
+.ftr-grid{display:grid;grid-template-columns:1fr;gap:26px}
+@media (min-width:860px){.ftr-grid{grid-template-columns:1.2fr 1fr 1fr;align-items:start}}
+.ftr p{margin:8px 0 0;color:var(--muted);font-size:15px}
+.ftr a{text-decoration:none}
+.ftr a:hover{color:var(--yellow)}
+.ftr .links{display:grid;gap:8px;font-size:15px}
+.ftr .copy{margin-top:34px;padding-top:20px;border-top:1px solid var(--edge);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:14px;color:var(--muted)}
+.ftr .copy b{color:var(--yellow)}
+
+/* floating wa */
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.6);transition:transform .35s var(--ease),opacity .35s}
+.fab:hover{transform:scale(1.07)}
+.fab.hide{opacity:0;transform:scale(.6) translateY(20px);pointer-events:none}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.d1{transition-delay:.08s}.js .rv.d2{transition-delay:.16s}.js .rv.d3{transition-delay:.24s}
+
+/* mobile */
+@media (max-width:1060px){
+  .nav,.hdr .btn-y{display:none}
+  .burger{display:grid;margin-left:auto}
+  .nav.m{display:flex}
+}
+@media (max-width:1060px){
+  .menu-open .nav{display:flex;position:fixed;left:0;right:0;top:var(--hdr-b,68px);flex-direction:column;gap:0;padding:12px 20px 24px;background:#121417;border-bottom:1px solid var(--edge);margin:0}
+  .menu-open .nav a{padding:14px 4px;font-size:18px;border-bottom:1px solid rgba(255,255,255,.06);border-radius:0}
+  .menu-open .nav .btn{margin-top:14px;display:flex;color:#15171a;border-bottom:0;border-radius:12px}
+}
+.nav .btn{display:none}
+@media (max-width:600px){
+  .sec{padding:72px 0}
+  .hero{padding:48px 0 90px}
+  .brand small{display:none}
+  .cta .btn{flex:1 1 100%}
+  .route{padding:20px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .rv,.js .hero h1 .ln span,.js .hero .kicker,.js .hero .lead,.js .hero .cta,.js .hero .chips,.js .hero .route{opacity:1!important;transform:none!important}
+  .hero-bg img{transform:none!important}
+  .beam{opacity:.75!important;transform:rotate(var(--rot)) scaleY(1)!important}
+  .why-i::before{transform:scaleX(1)!important}
+  .step .pin{border-color:var(--yellow)!important;color:#15171a!important;background:var(--yellow)!important}
+  .draw{stroke-dashoffset:0!important}
+  .qz-opt .mk{transform:none!important}
+}
+</style>
+<link rel="canonical" href="https://yusuf4ikkk.github.io/demo-glavnaya-doroga/">
+<meta property="og:url" content="https://yusuf4ikkk.github.io/demo-glavnaya-doroga/">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Главная дорога">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="geo.region" content="KG-GB"><meta name="geo.placename" content="Бишкек"><meta name="geo.position" content="42.875993;74.657863"><meta name="ICBM" content="42.875993, 74.657863">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Главная дорога","url":"https://yusuf4ikkk.github.io/demo-glavnaya-doroga/","description":"Автошкола «Главная дорога» в Бишкеке: категории B и C / BC, теория, вождение на механике и автомате, автосимулятор, сопровождение на экзамене в ГАИ. Ул. Лермонтова, 2. Ежедневно 10:00–20:00.","image":"https://images.unsplash.com/photo-1618941240535-234c3212e3e7?auto=format&fit=crop&w=1200&h=630&q=75","telephone":"+996504541122","address":{"@type":"PostalAddress","streetAddress":"ул. Лермонтова, 2 (2 этаж, офис 203)","addressLocality":"Бишкек","addressCountry":"KG"},"geo":{"@type":"GeoCoordinates","latitude":42.875993,"longitude":74.657863},"hasMap":"https://www.google.com/maps/search/?api=1&query=42.875993,74.657863","areaServed":"Бишкек","sameAs":["https://www.instagram.com/glavnaya_doroga_bishkek/"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","ratingCount":"184","bestRating":"5"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:00","closes":"20:00"}]}</script>
+</head>
+<body>
+
+
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Главная дорога — наверх">
+      <svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true"><rect x="9" y="9" width="24" height="24" rx="2" transform="rotate(45 21 21)" fill="#f5c518" stroke="#f3f1ea" stroke-width="3.2"/><rect x="5.5" y="5.5" width="31" height="31" rx="3" transform="rotate(45 21 21)" fill="none" stroke="#15171a" stroke-width="1.4" opacity=".0"/></svg>
+      <span><b>Главная дорога</b><small>Автошкола · Бишкек</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Меню">
+      <a href="#services">Обучение</a>
+      <a href="#why">Почему мы</a>
+      <a href="#steps">Как записаться</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#contacts">Контакты</a>
+      <a class="btn btn-y" href="#book">Записаться</a>
+    </nav>
+    <a class="btn btn-y" href="#book">Записаться</a>
+    <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav"><span></span></button>
+  </div>
+  <div class="mprog" aria-hidden="true"><i id="mprog"></i></div>
+</header>
+
+<div class="rail" aria-hidden="true">
+  <div class="dash" id="railDash"></div>
+  <svg class="car" id="railCar" width="28" height="48" viewBox="0 0 28 48"><rect x="2" y="2" width="24" height="44" rx="9" fill="#f3f1ea"/><rect x="5" y="12" width="18" height="10" rx="3" fill="#15171a"/><rect x="5" y="32" width="18" height="7" rx="3" fill="#15171a"/><rect x="4" y="2.5" width="6" height="3" rx="1.5" fill="#fff7c9"/><rect x="18" y="2.5" width="6" height="3" rx="1.5" fill="#fff7c9"/><rect x="4" y="43" width="6" height="2.5" rx="1.2" fill="#ff5a4a"/><rect x="18" y="43" width="6" height="2.5" rx="1.2" fill="#ff5a4a"/></svg>
+  <div class="km" id="railKm">КМ<br>0,0</div>
+</div>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="h1">
+  <div class="hero-bg"><img src="https://images.unsplash.com/photo-1618941240535-234c3212e3e7?auto=format&fit=crop&w=1920&q=75" srcset="https://images.unsplash.com/photo-1618941240535-234c3212e3e7?auto=format&fit=crop&w=800&q=75 800w, https://images.unsplash.com/photo-1618941240535-234c3212e3e7?auto=format&fit=crop&w=1400&q=75 1400w, https://images.unsplash.com/photo-1618941240535-234c3212e3e7?auto=format&fit=crop&w=1920&q=75 1920w" sizes="100vw" width="1920" height="1280" alt="Ночная городская дорога с мокрым асфальтом и светофорами" fetchpriority="high"></div>
+  <div class="beam l" aria-hidden="true"></div>
+  <div class="beam r" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <span class="kicker">Автошкола · Бишкек · B и C / BC</span>
+      <h1 id="h1"><span class="ln"><span>От первого урока</span></span><span class="ln"><span>до&nbsp;прав —</span></span><span class="ln"><span>по&nbsp;<em>главной дороге</em></span></span></h1>
+      <p class="lead">Теория, вождение на механике или автомате, тренировки на симуляторе и сопровождение на экзамене в ГАИ. Всё обучение — около 2,5 месяцев.</p>
+      <div class="cta">
+        <a class="btn btn-y" href="#book" data-svc="Обучение на категорию B">
+          Записаться на обучение
+          <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h11M10 4l5 5-5 5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn-o" href="#services">Категории и программа</a>
+      </div>
+      <div class="chips">
+        <a class="chip" href="https://2gis.kg/bishkek/firm/70000001021886697" target="_blank" rel="noopener">
+          <span class="stars" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z"/></svg><svg width="15" height="15" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z"/></svg><svg width="15" height="15" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z"/></svg><svg width="15" height="15" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z"/></svg><svg width="15" height="15" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z"/></svg>
+          </span>
+          4,9 · 184 оценки в 2GIS
+        </a>
+        <span class="chip st" id="status"><span class="dot"></span><span class="st-t">Ежедневно 10:00–20:00</span></span>
+      </div>
+    </div>
+
+    <aside class="route" aria-label="Маршрут обучения">
+      <h2>Маршрут к правам</h2>
+      <ol>
+        <li><b>01</b><span>Теория<small>Правила дорожного движения</small></span></li>
+        <li><b>02</b><span>Симулятор<small>Первые навыки без стресса</small></span></li>
+        <li><b>03</b><span>Практика<small>Механика или автомат</small></span></li>
+        <li><b>04</b><span>Экзамен в ГАИ<small>С сопровождением школы</small></span></li>
+      </ol>
+      <div class="meta">
+        <div><strong>~2,5 мес</strong>срок обучения</div>
+        <div><strong>10</strong>инструкторов</div>
+        <div><strong>2</strong>симулятора</div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<div class="marq" aria-hidden="true">
+  <div class="track">
+    <ul><li>Категория B</li><li>Категория C / BC</li><li>Механика</li><li>Автомат</li><li>Автосимулятор</li><li>Теория ПДД</li><li>Экзамен в ГАИ</li></ul>
+    <ul><li>Категория B</li><li>Категория C / BC</li><li>Механика</li><li>Автомат</li><li>Автосимулятор</li><li>Теория ПДД</li><li>Экзамен в ГАИ</li></ul>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="sec" id="services" aria-labelledby="svc-t">
+  <div class="wrap">
+    <div class="sec-h rv">
+      <span class="km"><i>КМ 01</i> Обучение</span>
+      <h2 class="t" id="svc-t">Выберите, с&nbsp;чего <em>начать</em></h2>
+      <p>Шесть направлений — от полного курса на категорию до отдельных часов практики. Нажмите «Выбрать», и мы подставим услугу в заявку.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc rv">
+        <figure><span class="plate">B</span><img src="https://images.unsplash.com/photo-1611508106567-6218ae6c5f6a?auto=format&fit=crop&w=720&h=450&q=75" width="720" height="450" loading="lazy" alt="Ученица за рулём легкового автомобиля в городе"></figure>
+        <div class="svc-b">
+          <h3>Категория B</h3>
+          <p>Полный курс на легковой автомобиль: теория, симулятор, практика по городу и подготовка к экзамену.</p>
+          <a class="btn btn-y" href="#book" data-svc="Обучение на категорию B">Выбрать <svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h11M10 4l5 5-5 5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </article>
+      <article class="svc rv d1">
+        <figure><span class="plate">C · BC</span><img src="https://images.unsplash.com/photo-1592805144716-feeccccef5ac?auto=format&fit=crop&w=720&h=450&q=75" width="720" height="450" loading="lazy" alt="Грузовик на трассе на закате"></figure>
+        <div class="svc-b">
+          <h3>Категория C / BC</h3>
+          <p>Обучение на грузовой транспорт — отдельно или вместе с категорией B, если нужны оба удостоверения.</p>
+          <a class="btn btn-y" href="#book" data-svc="Обучение на категорию C / BC">Выбрать <svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h11M10 4l5 5-5 5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </article>
+      <article class="svc rv d2">
+        <figure><span class="plate">ПДД</span><img src="https://images.unsplash.com/photo-1573846764373-39f57aaeda0a?auto=format&fit=crop&w=720&h=450&q=75" width="720" height="450" loading="lazy" alt="Набор дорожных знаков: ограничение скорости, запрет обгона, стоп"></figure>
+        <div class="svc-b">
+          <h3>Теория (курс)</h3>
+          <p>Правила дорожного движения, знаки и разметка, разбор экзаменационных билетов — чтобы теорию сдать спокойно.</p>
+          <a class="btn btn-y" href="#book" data-svc="Теория (курс)">Выбрать <svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h11M10 4l5 5-5 5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </article>
+      <article class="svc rv">
+        <figure><span class="plate">МКПП · АКПП</span><img src="https://images.unsplash.com/photo-1763301213075-173e7856d3e4?auto=format&fit=crop&w=720&h=450&q=75" width="720" height="450" loading="lazy" alt="Рычаг механической коробки передач крупным планом"></figure>
+        <div class="svc-b">
+          <h3>Практическое вождение</h3>
+          <p>Почасовые занятия с инструктором на механике или на автомате — как часть курса или чтобы восстановить навык.</p>
+          <a class="btn btn-y" href="#book" data-svc="Практическое вождение (почасово)">Выбрать <svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h11M10 4l5 5-5 5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </article>
+      <article class="svc rv d1">
+        <figure><span class="plate">SIM</span><img src="https://images.unsplash.com/photo-1760553121003-93afc4d88ae0?auto=format&fit=crop&w=720&h=450&q=75" width="720" height="450" loading="lazy" alt="Тренировка на автосимуляторе с рулём и педалями"></figure>
+        <div class="svc-b">
+          <h3>Автосимулятор</h3>
+          <p>Руль, педали и экран: отработка первых движений до выезда в город. В школе два симулятора.</p>
+          <a class="btn btn-y" href="#book" data-svc="Занятия на автосимуляторе">Выбрать <svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h11M10 4l5 5-5 5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </article>
+      <article class="svc rv d2">
+        <figure><span class="plate">ГАИ</span><img src="https://images.unsplash.com/photo-1630406144797-821be1f35d75?auto=format&fit=crop&w=720&h=450&q=75" width="720" height="450" loading="lazy" alt="Экзаменатор с планшетом на автодроме во время экзамена по вождению"></figure>
+        <div class="svc-b">
+          <h3>Сопровождение на экзамене</h3>
+          <p>Едем на экзамен в ГАИ вместе: подскажем порядок, поддержим перед теорией и практикой.</p>
+          <a class="btn btn-y" href="#book" data-svc="Сопровождение на экзаменах в ГАИ">Выбрать <svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h11M10 4l5 5-5 5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="sec why" id="why" aria-labelledby="why-t">
+  <div class="wrap">
+    <div class="sec-h rv">
+      <span class="km"><i>КМ 02</i> Почему мы</span>
+      <h2 class="t" id="why-t">Учим ездить, а&nbsp;не&nbsp;только <em>сдавать</em></h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-i rv">
+        <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14.2c3 .2 5 2.6 5 5.8"/></svg></div>
+        <h3>10 инструкторов</h3>
+        <p>Проще подобрать удобное время практики — утром, днём или вечером.</p>
+      </div>
+      <div class="why-i rv d1">
+        <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="11" rx="2"/><path d="M8 20h8M12 15v5"/><circle cx="12" cy="9.5" r="2.4"/></svg></div>
+        <h3>2 симулятора</h3>
+        <p>Первые движения рулём и педалями — в спокойной обстановке, без трафика.</p>
+      </div>
+      <div class="why-i rv d2">
+        <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="12" cy="19" r="2"/><path d="M5 7v10M12 7v10M19 7v5H5"/></svg></div>
+        <h3>Механика или автомат</h3>
+        <p>Выбираете коробку передач сами — практика есть на обоих вариантах.</p>
+      </div>
+      <div class="why-i rv d3">
+        <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z"/><path d="M8.5 12l2.4 2.4 4.6-4.8"/></svg></div>
+        <h3>До экзамена и на нём</h3>
+        <p>Сопровождаем курсантов на экзамене в ГАИ — вы не останетесь одни.</p>
+      </div>
+    </div>
+
+    <div class="about">
+      <div class="about-ph rv">
+        <img id="para" src="https://images.unsplash.com/photo-1537211790624-e6f568af4b13?auto=format&fit=crop&w=900&h=780&q=75" width="900" height="780" loading="lazy" alt="Инструктор и ученик в салоне автомобиля перед занятием">
+        <span class="tag">Ул. Лермонтова, 2 · офис 203</span>
+      </div>
+      <div class="rv d1">
+        <span class="km"><i>О школе</i></span>
+        <h3>Автошкола «Главная дорога»</h3>
+        <p>Готовим водителей категорий B и C / BC. Курс собран в понятный маршрут: теория, симулятор, практика по городу и экзамен в ГАИ.</p>
+        <p>Учиться можно на механике или на автомате. Администратор подскажет расписание групп и подберёт инструктора под ваше время.</p>
+        <dl class="spec">
+          <div><dt>Инструкторов</dt><dd>10</dd></div>
+          <div><dt>Симуляторов</dt><dd>2</dd></div>
+          <div><dt>Срок обучения</dt><dd>~2,5 месяца</dd></div>
+          <div><dt>Режим</dt><dd>Ежедневно 10–20</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NUMBERS -->
+<section class="nums" aria-label="Цифры">
+  <div class="wrap">
+    <div class="nums-in">
+      <div class="num rv"><strong data-to="4.9" data-dec="1">4,9</strong><span>рейтинг в 2GIS</span></div>
+      <div class="num rv d1"><strong data-to="184">184</strong><span>оценки в 2GIS</span></div>
+      <div class="num rv d2"><strong data-to="7" id="daysOpen">7</strong><span>дней в неделю открыты</span></div>
+      <div class="num rv d3"><strong data-to="1">1</strong><span>мин на заявку</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section class="sec steps" id="steps" aria-labelledby="steps-t">
+  <div class="wrap">
+    <div class="sec-h rv">
+      <span class="km"><i>КМ 03</i> Как записаться</span>
+      <h2 class="t" id="steps-t">Три точки на&nbsp;<em>маршруте</em></h2>
+    </div>
+    <div class="steps-road" id="stepsRoad">
+      <svg class="hpath" viewBox="0 0 1140 70" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 36 H1140" stroke="#2e333b" stroke-width="16" fill="none" stroke-linecap="round"/>
+        <path class="draw" id="hdraw" d="M0 36 H1140" stroke="#f5c518" stroke-width="3" fill="none" stroke-dasharray="1140" stroke-dashoffset="1140"/>
+      </svg>
+      <svg class="steps-svg" viewBox="0 0 44 100" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M22 0 V100" stroke="#2e333b" stroke-width="12" fill="none" vector-effect="non-scaling-stroke"/>
+        <path class="draw" id="vdraw" d="M22 0 V100" stroke="#f5c518" stroke-width="3" fill="none" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" vector-effect="non-scaling-stroke"/>
+      </svg>
+      <div class="step rv"><span class="pin">01</span><span class="lbl">Старт</span><h3>Оставьте заявку</h3><p>Выберите категорию, коробку передач и удобное время. Это займёт около минуты.</p></div>
+      <div class="step rv d1"><span class="pin">02</span><span class="lbl">Связь</span><h3>Ответим в WhatsApp</h3><p>Администратор уточнит расписание групп, стоимость и подберёт инструктора.</p></div>
+      <div class="step rv d2"><span class="pin">03</span><span class="lbl">Поехали</span><h3>Начните обучение</h3><p>Теория, симулятор, практика — и в конце экзамен в ГАИ с сопровождением.</p></div>
+    </div>
+    <p class="finish rv"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 21V4M5 4h13l-2.5 4L18 12H5"/></svg>Финиш маршрута — водительское удостоверение в руках.</p>
+  </div>
+</section>
+
+<!-- SIGN QUIZ -->
+<section class="sec qz" id="znaki" aria-labelledby="qz-t">
+  <div class="wrap">
+    <div class="sec-h rv">
+      <span class="km"><i>ПДД</i> Разминка</span>
+      <h2 class="t" id="qz-t">Знаете <em>знаки?</em></h2>
+      <p>Шесть знаков, которые встречаются в Бишкеке на каждом перекрёстке. Выберите ответ — машинка проедет на один участок дальше.</p>
+    </div>
+    <div class="qz-card rv d1" id="qz">
+      <div class="qz-road" id="qzRoad" aria-hidden="true">
+        <div class="qz-lane"><span class="qz-lane-b"></span><span class="qz-lane-f"><i></i></span></div>
+        <span class="qz-st" style="--k:1"></span><span class="qz-st" style="--k:2"></span><span class="qz-st" style="--k:3"></span><span class="qz-st" style="--k:4"></span><span class="qz-st" style="--k:5"></span><span class="qz-st" style="--k:6"></span>
+        <svg class="qz-flag" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 22V3"/><path d="M5 3h14l-3 4.5L19 12H5" fill="currentColor" fill-opacity=".25"/></svg>
+        <div class="qz-carpath">
+          <svg class="qz-car" width="48" height="26" viewBox="0 0 48 26"><rect x="2" y="1" width="44" height="24" rx="9" fill="#f3f1ea"/><rect x="27" y="4" width="10" height="18" rx="3" fill="#15171a"/><rect x="8" y="5" width="7" height="16" rx="3" fill="#15171a"/><rect x="42.5" y="3.5" width="3" height="6" rx="1.5" fill="#fff7c9"/><rect x="42.5" y="16.5" width="3" height="6" rx="1.5" fill="#fff7c9"/><rect x="2.5" y="3.5" width="2.5" height="6" rx="1.2" fill="#ff5a4a"/><rect x="2.5" y="16.5" width="2.5" height="6" rx="1.2" fill="#ff5a4a"/></svg>
+        </div>
+      </div>
+
+      <div class="qz-body" id="qzPlay">
+        <figure class="qz-stage">
+          <figcaption id="qzCap">Знак 1</figcaption>
+          <!-- 2.1 Главная дорога -->
+          <svg class="qz-sign" data-sign="0" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Дорожный знак: жёлтый ромб в белой рамке">
+            <g transform="rotate(45 100 100)"><rect x="35" y="35" width="130" height="130" rx="7" fill="#fff" stroke="#1a1a1a" stroke-width="2.5"/><rect x="54" y="54" width="92" height="92" rx="2" fill="#f5c518"/></g>
+          </svg>
+          <!-- 2.4 Уступите дорогу -->
+          <svg class="qz-sign" data-sign="1" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Дорожный знак: перевёрнутый белый треугольник с красной каймой" hidden>
+            <polygon points="14,30 186,30 100,178" fill="#fff" stroke="#fff" stroke-width="16" stroke-linejoin="round"/>
+            <polygon points="14,30 186,30 100,178" fill="#d8232a" stroke="#d8232a" stroke-width="6" stroke-linejoin="round"/>
+            <polygon points="48,50 152,50 100,139" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+          </svg>
+          <!-- 2.5 Движение без остановки запрещено -->
+          <svg class="qz-sign" data-sign="2" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Дорожный знак: красный восьмиугольник с надписью STOP" hidden>
+            <polygon points="133.7,18.7 181.3,66.3 181.3,133.7 133.7,181.3 66.3,181.3 18.7,133.7 18.7,66.3 66.3,18.7" fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+            <polygon points="130.6,26.1 173.9,69.4 173.9,130.6 130.6,173.9 69.4,173.9 26.1,130.6 26.1,69.4 69.4,26.1" fill="#d8232a"/>
+            <text x="100" y="118" text-anchor="middle" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="50" textLength="124" lengthAdjust="spacingAndGlyphs">STOP</text>
+          </svg>
+          <!-- 3.1 Въезд запрещён -->
+          <svg class="qz-sign" data-sign="3" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Дорожный знак: красный круг с белой горизонтальной полосой" hidden>
+            <circle cx="100" cy="100" r="92" fill="#fff"/>
+            <circle cx="100" cy="100" r="86" fill="#d8232a"/>
+            <rect x="36" y="86" width="128" height="28" rx="2" fill="#fff"/>
+          </svg>
+          <!-- 5.19.1 Пешеходный переход -->
+          <svg class="qz-sign" data-sign="4" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Дорожный знак: синий квадрат, в белом треугольнике человек идёт по полосам" hidden>
+            <rect x="8" y="8" width="184" height="184" rx="14" fill="#fff"/>
+            <rect x="14" y="14" width="172" height="172" rx="10" fill="#1f5aa6"/>
+            <polygon points="100,32 172,158 28,158" fill="#fff" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+            <g fill="#15171a"><rect x="44" y="141" width="12" height="9"/><rect x="64" y="141" width="12" height="9"/><rect x="84" y="141" width="12" height="9"/><rect x="104" y="141" width="12" height="9"/><rect x="124" y="141" width="12" height="9"/><rect x="144" y="141" width="12" height="9"/></g>
+            <circle cx="103" cy="70" r="9" fill="#15171a"/>
+            <g stroke="#15171a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M101 84 L96 110"/><path d="M96 110 L86 122 L80 134"/><path d="M96 110 L108 122 L114 134"/><path d="M100 90 L88 98 L84 108"/><path d="M100 90 L110 100 L120 102"/></g>
+          </svg>
+          <!-- 3.27 Остановка запрещена -->
+          <svg class="qz-sign" data-sign="5" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Дорожный знак: синий круг с красной каймой и красным косым крестом" hidden>
+            <circle cx="100" cy="100" r="94" fill="#fff"/>
+            <circle cx="100" cy="100" r="81" fill="#1f5aa6" stroke="#d8232a" stroke-width="18"/>
+            <g stroke="#d8232a" stroke-width="16"><path d="M44 44 L156 156"/><path d="M156 44 L44 156"/></g>
+          </svg>
+        </figure>
+
+        <div class="qz-q">
+          <div class="qz-meta"><span>Вопрос <b id="qzNum">1</b> / 6</span><span>Верно: <b id="qzScore">0</b></span></div>
+          <h3 id="qzQ" tabindex="-1">Что означает этот знак?</h3>
+          <ul class="qz-opts" id="qzOpts">
+            <li><button class="qz-opt" type="button"><span class="l">А</span><span class="tx">Пересечение равнозначных дорог</span><svg class="mk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="y" d="M5 12.5l4.5 4.5L19 7.5"/><path class="n" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button></li>
+            <li><button class="qz-opt" type="button"><span class="l">Б</span><span class="tx">Главная дорога</span><svg class="mk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="y" d="M5 12.5l4.5 4.5L19 7.5"/><path class="n" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button></li>
+            <li><button class="qz-opt" type="button"><span class="l">В</span><span class="tx">Конец главной дороги</span><svg class="mk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="y" d="M5 12.5l4.5 4.5L19 7.5"/><path class="n" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button></li>
+          </ul>
+          <div id="qzLive" aria-live="polite">
+            <div class="qz-fb" id="qzFb" hidden><strong id="qzFbT"></strong><p id="qzFbP"></p></div>
+          </div>
+          <button class="btn btn-y qz-next" id="qzNext" type="button" hidden>Следующий знак <svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h11M10 4l5 5-5 5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </div>
+
+      <div class="qz-res" id="qzRes" hidden>
+        <div class="qz-score" aria-hidden="true"><span id="qzBig">0</span><small>/ 6</small></div>
+        <div class="qz-dots" id="qzDots" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <h3 id="qzResT" tabindex="-1">Остальное разберём <em>на&nbsp;теории</em></h3>
+        <p id="qzResP"></p>
+        <div class="qz-acts">
+          <button class="btn btn-y" id="qzBook" type="button">Записаться на теорию <svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h11M10 4l5 5-5 5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button class="btn btn-o" id="qzAgain" type="button"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4.5h4.5"/></svg>Пройти ещё раз</button>
+        </div>
+        <p class="qz-note">Это короткая разминка, а не экзаменационный билет. Полный разбор знаков и разметки — на курсе теории.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="sec book" id="book" aria-labelledby="book-t">
+  <div class="wrap book-grid">
+    <div class="book-aside rv">
+      <span class="km"><i>КМ 04</i> Запись</span>
+      <h2 class="t" id="book-t" style="margin-top:14px">Записаться на&nbsp;<em>обучение</em></h2>
+      <p style="color:var(--muted);font-size:18px;margin:16px 0 0">Заполните форму — она откроет WhatsApp с готовым сообщением. Останется нажать «Отправить».</p>
+      <ul>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Без звонков: всё обсуждаем в переписке</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Стоимость и расписание пришлёт администратор</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Можно написать в любой день — работаем ежедневно</li>
+      </ul>
+    </div>
+    <form class="form rv d1" id="form" novalidate>
+      <h3>Заявка</h3>
+      <div class="f"><label for="fName">Ваше имя</label><input id="fName" name="name" type="text" maxlength="60" autocomplete="name" placeholder="Например, Айбек" required></div>
+      <div class="f"><label for="fSvc">Что нужно</label>
+        <select id="fSvc" name="svc">
+          <option>Обучение на категорию B</option>
+          <option>Обучение на категорию C / BC</option>
+          <option>Теория (курс)</option>
+          <option>Практическое вождение (почасово)</option>
+          <option>Занятия на автосимуляторе</option>
+          <option>Сопровождение на экзаменах в ГАИ</option>
+        </select>
+      </div>
+      <fieldset class="seg" id="catSeg"><legend>Категория</legend>
+        <label><input type="radio" name="cat" value="B" checked><span>B</span></label>
+        <label><input type="radio" name="cat" value="C"><span>C</span></label>
+        <label><input type="radio" name="cat" value="BC"><span>BC</span></label>
+      </fieldset>
+      <fieldset class="seg"><legend>Коробка передач</legend>
+        <label><input type="radio" name="gear" value="механика" checked><span>Механика</span></label>
+        <label><input type="radio" name="gear" value="автомат"><span>Автомат</span></label>
+      </fieldset>
+      <div class="f"><label for="fTime">Удобное время</label>
+        <select id="fTime" name="time">
+          <option value="">Не важно</option>
+          <option>Утро, 10:00–13:00</option>
+          <option>День, 13:00–17:00</option>
+          <option>Вечер, 17:00–20:00</option>
+          <option>Только выходные</option>
+        </select>
+      </div>
+      <div class="f"><label for="fCom">Комментарий</label><textarea id="fCom" name="comment" maxlength="500" placeholder="Например: есть опыт вождения, хочу начать в следующем месяце"></textarea></div>
+      <button class="btn btn-y" type="submit">
+        <svg width="20" height="20" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 6.9L3 29l6.5-2c1.9 1 4.1 1.6 6.5 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.3c-2.1 0-4.1-.6-5.8-1.7l-.4-.3-3.9 1.2 1.2-3.7-.3-.4c-1.2-1.7-1.9-3.8-1.9-5.9C4.9 9.8 9.9 4.9 16 4.9s11.1 4.9 11.1 10.9S22.1 26.3 16 26.3zm6.1-8.1c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1.1-2.6c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.7-.4z"/></svg>
+        Отправить в WhatsApp
+      </button>
+      <p class="note">Нажимая кнопку, вы откроете чат с автошколой. Данные никуда не сохраняются.</p>
+    </form>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" id="faq" aria-labelledby="faq-t">
+  <div class="wrap">
+    <div class="sec-h rv">
+      <span class="km"><i>КМ 05</i> Вопросы</span>
+      <h2 class="t" id="faq-t">Частые <em>вопросы</em></h2>
+    </div>
+    <div class="faq-list">
+      <details class="rv"><summary>Сколько длится обучение?<i aria-hidden="true"></i></summary><p>Около 2,5 месяцев. Точное расписание теории и практики для вашей группы уточнит администратор.</p></details>
+      <details class="rv"><summary>Можно учиться на автомате?<i aria-hidden="true"></i></summary><p>Да, практика есть и на механике, и на автомате. Отметьте нужный вариант в заявке.</p></details>
+      <details class="rv"><summary>Сколько стоит обучение?<i aria-hidden="true"></i></summary><p>Актуальную стоимость для вашей категории уточнит администратор — оставьте заявку, и вам ответят в WhatsApp.</p></details>
+      <details class="rv"><summary>Права уже есть, но нет практики. Можно взять только вождение?<i aria-hidden="true"></i></summary><p>Да, практическое вождение можно брать почасово. Количество занятий и время подберёте вместе с администратором.</p></details>
+      <details class="rv"><summary>Вы помогаете на&nbsp;экзамене в&nbsp;ГАИ?<i aria-hidden="true"></i></summary><p>Да, школа сопровождает курсантов на экзаменах в ГАИ. Порядок и даты уточнит администратор.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTS -->
+<section class="sec" id="contacts" aria-labelledby="ct-t" style="padding-top:24px">
+  <div class="wrap">
+    <div class="sec-h rv">
+      <span class="km"><i>КМ 06</i> Контакты</span>
+      <h2 class="t" id="ct-t">Приезжайте на&nbsp;<em>Лермонтова, 2</em></h2>
+    </div>
+    <div class="ct-grid">
+      <div class="ct-card rv">
+        <div class="ct-row"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><small>Адрес</small><span>Бишкек, ул. Лермонтова, 2 — 2&nbsp;этаж, офис 203</span></div></div>
+        <div class="ct-row"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg><div><small>Телефон</small><a href="tel:+996504541122">+996 504 541 122</a></div></div>
+        <div class="ct-row"><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 6.9L3 29l6.5-2c1.9 1 4.1 1.6 6.5 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.3c-2.1 0-4.1-.6-5.8-1.7l-.4-.3-3.9 1.2 1.2-3.7-.3-.4c-1.2-1.7-1.9-3.8-1.9-5.9C4.9 9.8 9.9 4.9 16 4.9s11.1 4.9 11.1 10.9S22.1 26.3 16 26.3z"/></svg><div><small>WhatsApp</small><a href="https://wa.me/996504541122" target="_blank" rel="noopener">Написать в WhatsApp</a></div></div>
+        <div class="ct-row"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><div><small>Instagram</small><a href="https://www.instagram.com/glavnaya_doroga_bishkek/" target="_blank" rel="noopener">@glavnaya_doroga_bishkek</a></div></div>
+        <table class="hours" id="hours" aria-label="Часы работы">
+          <tbody>
+            <tr><td>Понедельник</td><td>10:00 – 20:00</td></tr>
+            <tr><td>Вторник</td><td>10:00 – 20:00</td></tr>
+            <tr><td>Среда</td><td>10:00 – 20:00</td></tr>
+            <tr><td>Четверг</td><td>10:00 – 20:00</td></tr>
+            <tr><td>Пятница</td><td>10:00 – 20:00</td></tr>
+            <tr><td>Суббота</td><td>10:00 – 20:00</td></tr>
+            <tr><td>Воскресенье</td><td>10:00 – 20:00</td></tr>
+          </tbody>
+        </table>
+        <div class="ct-btns">
+          <a class="btn btn-y" href="#book">Записаться</a>
+          <a class="btn btn-o" href="tel:+996504541122">Позвонить</a>
+        </div>
+      </div>
+      <div class="map rv d1">
+        <iframe src="https://maps.google.com/maps?q=42.875993,74.657863&z=16&hl=ru&output=embed" loading="lazy" title="Автошкола «Главная дорога» на карте" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <a class="btn btn-y route-link" href="https://www.google.com/maps/search/?api=1&query=42.875993,74.657863" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8z"/></svg>
+          Построить маршрут
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <a class="brand" href="#top"><svg width="38" height="38" viewBox="0 0 42 42" aria-hidden="true"><rect x="9" y="9" width="24" height="24" rx="2" transform="rotate(45 21 21)" fill="#f5c518" stroke="#f3f1ea" stroke-width="3.2"/></svg><span><b>Главная дорога</b><small>Автошкола · Бишкек</small></span></a>
+        <p>Категории B и C / BC. Теория, практика, симулятор и экзамен — одним маршрутом.</p>
+      </div>
+      <div class="links">
+        <a href="#services">Обучение</a><a href="#steps">Как записаться</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a>
+      </div>
+      <div class="links">
+        <span>ул. Лермонтова, 2, офис 203</span>
+        <a href="tel:+996504541122">+996 504 541 122</a>
+        <a href="https://wa.me/996504541122" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.instagram.com/glavnaya_doroga_bishkek/" target="_blank" rel="noopener">Instagram</a>
+        <span style="color:var(--muted)">Ежедневно 10:00–20:00</span>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© <span id="year">2026</span> Автошкола «Главная дорога»</span>
+      <span>Сайт сделал <b>Yusufix</b> · Демо-концепт · Фото: Unsplash</span>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="https://wa.me/996504541122" target="_blank" rel="noopener" aria-label="Написать в WhatsApp">
+  <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 6.9L3 29l6.5-2c1.9 1 4.1 1.6 6.5 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.3c-2.1 0-4.1-.6-5.8-1.7l-.4-.3-3.9 1.2 1.2-3.7-.3-.4c-1.2-1.7-1.9-3.8-1.9-5.9C4.9 9.8 9.9 4.9 16 4.9s11.1 4.9 11.1 10.9S22.1 26.3 16 26.3zm6.1-8.1c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1.1-2.6c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.7-.4z"/></svg>
+</a>
+
+<script>
+(function(){
+  var WA = "996504541122";
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var root = document.documentElement;
+
+
+  /* burger */
+  var hdr = document.getElementById("hdr"), burger = document.getElementById("burger"), nav = document.getElementById("nav");
+  function setHdrB(){ root.style.setProperty("--hdr-b", Math.max(0, hdr.getBoundingClientRect().bottom) + "px"); }
+  function closeMenu(){ document.body.classList.remove("menu-open"); burger.setAttribute("aria-expanded","false"); burger.setAttribute("aria-label","Открыть меню"); }
+  burger.addEventListener("click", function(){
+    setHdrB();
+    var o = document.body.classList.toggle("menu-open");
+    burger.setAttribute("aria-expanded", o ? "true" : "false");
+    burger.setAttribute("aria-label", o ? "Закрыть меню" : "Открыть меню");
+  });
+  nav.querySelectorAll("a").forEach(function(a){ a.addEventListener("click", closeMenu); });
+  document.addEventListener("keydown", function(e){ if(e.key === "Escape") closeMenu(); });
+
+  /* hours / status */
+  var H = [[600,1200],[600,1200],[600,1200],[600,1200],[600,1200],[600,1200],[600,1200]];
+  var DAYS = ["понедельник","вторник","среду","четверг","пятницу","субботу","воскресенье"];
+  function nowBishkek(){
+    var p = new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Bishkek",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date());
+    var g = function(t){ return p.find(function(x){ return x.type === t; }).value; };
+    return {d:["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].indexOf(g("weekday")), m:+g("hour")*60 + +g("minute")};
+  }
+  function hm(m){ var h = Math.floor(m/60), mm = m%60; return (h<10?"0":"")+h+":"+(mm<10?"0":"")+mm; }
+  var st = document.getElementById("status");
+  function updStatus(){
+    var n = nowBishkek(), h = H[n.d], txt, open = false;
+    if(h && n.m >= h[0] && n.m < h[1]){ open = true; txt = "Сейчас открыто · до " + hm(h[1]); }
+    else if(h && n.m < h[0]){ txt = "Сейчас закрыто · откроемся сегодня в " + hm(h[0]); }
+    else {
+      for(var i=1;i<=7;i++){ var d=(n.d+i)%7; if(H[d]){ txt = "Сейчас закрыто · откроемся " + (i===1 ? "завтра" : "в " + DAYS[d]) + " в " + hm(H[d][0]); break; } }
+    }
+    st.classList.toggle("open", open); st.classList.toggle("closed", !open);
+    st.querySelector(".st-t").textContent = txt;
+    var rows = document.querySelectorAll("#hours tr");
+    rows.forEach(function(r,i){ r.classList.toggle("today", i === n.d); });
+  }
+  updStatus(); setInterval(updStatus, 60000);
+  document.getElementById("daysOpen").setAttribute("data-to", H.filter(Boolean).length);
+
+  /* service pre-select */
+  var form = document.getElementById("form"), sel = document.getElementById("fSvc");
+  function setCat(v){ var r = form.querySelector('input[name="cat"][value="'+v+'"]'); if(r) r.checked = true; }
+  document.querySelectorAll("[data-svc]").forEach(function(b){
+    b.addEventListener("click", function(){
+      var v = b.getAttribute("data-svc");
+      sel.value = v;
+      if(v.indexOf("категорию B") > -1) setCat("B");
+      if(v.indexOf("C / BC") > -1 && form.querySelector('input[name="cat"]:checked').value === "B") setCat("C");
+      form.classList.remove("flash"); void form.offsetWidth; form.classList.add("flash");
+    });
+  });
+  sel.addEventListener("change", function(){
+    if(sel.value.indexOf("категорию B") > -1) setCat("B");
+    if(sel.value.indexOf("C / BC") > -1 && form.querySelector('input[name="cat"]:checked').value === "B") setCat("C");
+  });
+
+  /* submit */
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var f = new FormData(form), name = (f.get("name")||"").trim();
+    if(!name){ var n = document.getElementById("fName"); n.focus(); n.setAttribute("placeholder","Пожалуйста, укажите имя"); return; }
+    var lines = [
+      "Здравствуйте! Хочу записаться на обучение (Главная дорога).",
+      "Имя: " + name,
+      "Услуга: " + f.get("svc"),
+      "Категория: " + f.get("cat"),
+      "Коробка передач: " + f.get("gear"),
+      f.get("time") ? "Удобное время: " + f.get("time") : "",
+      (f.get("comment")||"").trim() ? "Комментарий: " + (f.get("comment")||"").trim() : ""
+    ].filter(Boolean);
+    window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
+  });
+
+  /* sign quiz */
+  (function(){
+    var Q = [
+      {o:["Пересечение равнозначных дорог","Главная дорога","Конец главной дороги"], a:1,
+       e:"Жёлтый ромб — вы на главной: на нерегулируемых перекрёстках уступают вам. Тот же ромб, перечёркнутый чёрной полосой, — конец главной дороги."},
+      {o:["Уступите дорогу","Движение без остановки запрещено","Главная дорога"], a:0,
+       e:"Перевёрнутый треугольник: пропустите транспорт на пересекаемой дороге. Останавливаться обязательно не нужно, если никому не мешаете."},
+      {o:["Остановка запрещена","Въезд запрещён","Движение без остановки запрещено"], a:2,
+       e:"Это знак STOP. Остановиться у стоп-линии нужно всегда, даже если перекрёсток пустой, а потом пропустить тех, кто едет по пересекаемой дороге."},
+      {o:["Движение запрещено","Въезд запрещён","Конец всех ограничений"], a:1,
+       e:"В народе «кирпич»: въезжать в этом направлении нельзя. Не путайте с «Движение запрещено» — там белый круг с красной каймой и без полосы."},
+      {o:["Пешеходный переход","Пешеходная дорожка","Осторожно, дети"], a:0,
+       e:"Синий квадрат с человеком на «зебре» — пешеходный переход. Пешеходам на нём нужно уступить. «Дети» — красный треугольник, это другой знак."},
+      {o:["Стоянка запрещена","Въезд запрещён","Остановка запрещена"], a:2,
+       e:"Красный крест на синем: здесь нельзя даже на минуту остановиться. С одной косой чертой — «Стоянка запрещена»: остановка можно, долгая стоянка нет."}
+    ];
+    var L = ["А","Б","В"];
+    var card = document.getElementById("qz"), roadEl = document.getElementById("qzRoad"), play = document.getElementById("qzPlay"), res = document.getElementById("qzRes");
+    var signs = card.querySelectorAll(".qz-sign"), sts = roadEl.querySelectorAll(".qz-st"), btns = card.querySelectorAll(".qz-opt");
+    var qEl = document.getElementById("qzQ"), num = document.getElementById("qzNum"), scoreEl = document.getElementById("qzScore"), cap = document.getElementById("qzCap");
+    var fb = document.getElementById("qzFb"), fbT = document.getElementById("qzFbT"), fbP = document.getElementById("qzFbP"), next = document.getElementById("qzNext");
+    var i = 0, score = 0, marks = [], answered = false;
+
+    function setP(k){ roadEl.style.setProperty("--p", k / Q.length); }
+    function show(n){
+      answered = false;
+      signs.forEach(function(s, j){ s.toggleAttribute("hidden", j !== n); s.classList.remove("on"); });
+      if(!reduce){ void signs[n].offsetWidth; signs[n].classList.add("on"); }
+      num.textContent = n + 1; cap.textContent = "Знак " + (n + 1);
+      btns.forEach(function(b, j){
+        b.disabled = false; b.className = "qz-opt";
+        b.querySelector(".tx").textContent = Q[n].o[j];
+        b.querySelector(".l").textContent = L[j];
+        b.setAttribute("aria-label", L[j] + ": " + Q[n].o[j]);
+      });
+      fb.hidden = true; next.hidden = true;
+    }
+    function pick(j){
+      if(answered) return; answered = true;
+      var q = Q[i], ok = j === q.a;
+      if(ok) score++;
+      marks[i] = ok;
+      btns.forEach(function(b, k){
+        b.disabled = true;
+        if(k === q.a) b.classList.add("ok");
+        else if(k === j) b.classList.add("bad");
+        else b.classList.add("dim");
+      });
+      sts[i].classList.add(ok ? "ok" : "bad");
+      scoreEl.textContent = score;
+      setP(i + 1);
+      fb.className = "qz-fb " + (ok ? "ok" : "bad");
+      fbT.textContent = ok ? "Верно!" : "Не совсем. Правильно: «" + q.o[q.a] + "»";
+      fbP.textContent = q.e;
+      fb.hidden = false;
+      next.firstChild.textContent = i === Q.length - 1 ? "Узнать результат " : "Следующий знак ";
+      next.hidden = false;
+      next.focus({preventScroll:true});
+    }
+    function finish(){
+      play.hidden = true; res.hidden = false;
+      document.getElementById("qzBig").textContent = score;
+      res.querySelectorAll(".qz-dots span").forEach(function(d, k){ d.className = marks[k] ? "ok" : "bad"; });
+      var t = score === Q.length ? "Чисто, без единой ошибки — знаки вы читаете уверенно. Остальное разберём на теории: разметку, очерёдность проезда и экзаменационные билеты."
+        : score >= 4 ? "Хороший старт: " + score + " из " + Q.length + ". Пара знаков сбила с курса — остальное разберём на теории, вместе с разметкой и билетами."
+        : "Ничего страшного — для этого и есть теория. Знаки, разметку и билеты разберём на занятиях по порядку, без зубрёжки наспех.";
+      document.getElementById("qzResP").textContent = t;
+      document.getElementById("qzResT").focus({preventScroll:true});
+      var r = card.getBoundingClientRect();
+      if(r.top < 0) card.scrollIntoView({behavior: reduce ? "auto" : "smooth", block:"start"});
+    }
+    function restart(){
+      i = 0; score = 0; marks = []; scoreEl.textContent = 0;
+      sts.forEach(function(s){ s.className = "qz-st"; });
+      setP(0); res.hidden = true; play.hidden = false; show(0);
+      qEl.focus({preventScroll:true});
+    }
+    btns.forEach(function(b, j){ b.addEventListener("click", function(){ pick(j); }); });
+    next.addEventListener("click", function(){
+      if(i < Q.length - 1){ i++; show(i); qEl.focus({preventScroll:true}); } else finish();
+    });
+    document.getElementById("qzAgain").addEventListener("click", restart);
+    document.getElementById("qzBook").addEventListener("click", function(){
+      sel.value = "Теория (курс)";
+      var com = document.getElementById("fCom"), line = "Прошёл(ла) мини-тест по знакам на сайте: " + score + " из " + Q.length + ". Хочу на курс теории.";
+      var cur = com.value.replace(/^Прошёл\(ла\) мини-тест по знакам[^\n]*\n?/, "").trim();
+      com.value = (line + (cur ? "\n" + cur : "")).slice(0, 500);
+      document.getElementById("book").scrollIntoView({behavior: reduce ? "auto" : "smooth", block:"start"});
+      form.classList.remove("flash"); void form.offsetWidth; form.classList.add("flash");
+      document.getElementById("fName").focus({preventScroll:true});
+    });
+    show(0); setP(0);
+  })();
+
+  /* year */
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  /* fab hide when form visible */
+  var fab = document.getElementById("fab");
+  if("IntersectionObserver" in window){
+    new IntersectionObserver(function(en){ en.forEach(function(x){ fab.classList.toggle("hide", x.isIntersecting); }); }, {threshold:.15}).observe(form);
+  }
+
+  /* counters */
+  function fmt(v, dec){ return dec ? v.toFixed(dec).replace(".", ",") : String(Math.round(v)); }
+  function count(el){
+    var to = parseFloat(el.getAttribute("data-to")), dec = +(el.getAttribute("data-dec")||0);
+    if(reduce){ el.textContent = fmt(to, dec); return; }
+    var t0 = null, dur = 1600;
+    function step(t){ if(!t0) t0 = t; var k = Math.min(1,(t-t0)/dur), e = 1 - Math.pow(1-k, 3); el.textContent = fmt(to*e, dec); if(k<1) requestAnimationFrame(step); }
+    requestAnimationFrame(step);
+  }
+
+  /* reveal + counters + steps */
+  var road = document.getElementById("stepsRoad");
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(en){
+      en.forEach(function(x){
+        if(!x.isIntersecting) return;
+        x.target.classList.add("in");
+        io.unobserve(x.target);
+      });
+    }, {threshold:.12, rootMargin:"0px 0px -6% 0px"});
+    document.querySelectorAll(".rv, .why-i").forEach(function(el){ io.observe(el); });
+    var cio = new IntersectionObserver(function(en){
+      en.forEach(function(x){ if(x.isIntersecting){ count(x.target); cio.unobserve(x.target); } });
+    }, {threshold:.6});
+    document.querySelectorAll("[data-to]").forEach(function(el){ el.textContent = fmt(0, +(el.getAttribute("data-dec")||0)); cio.observe(el); });
+  } else {
+    root.classList.add("no-io");
+    document.querySelectorAll(".rv").forEach(function(el){ el.classList.add("in"); });
+  }
+
+  /* scroll-linked: road rail, progress, route drawing, parallax */
+  var dash = document.getElementById("railDash"), car = document.getElementById("railCar"), km = document.getElementById("railKm"), mprog = document.getElementById("mprog");
+  var hdraw = document.getElementById("hdraw"), vdraw = document.getElementById("vdraw"), steps = road.querySelectorAll(".step"), para = document.getElementById("para");
+  var ticking = false;
+  function onScroll(){
+    var y = window.scrollY, vh = window.innerHeight, max = Math.max(1, document.documentElement.scrollHeight - vh), p = Math.min(1, Math.max(0, y / max));
+    mprog.style.transform = "scaleX(" + p + ")";
+    if(!reduce){ dash.style.transform = "translate3d(0," + ((y*0.8) % 48) + "px,0)"; }
+    var railH = dash.parentNode.clientHeight;
+    car.style.transform = "translate3d(0," + ((railH - 110) * p + 20) + "px,0)";
+    km.innerHTML = "КМ<br>" + (p*6).toFixed(1).replace(".", ",");
+    /* route */
+    var r = road.getBoundingClientRect();
+    var rp = Math.min(1, Math.max(0, (vh*0.85 - r.top) / (r.height + vh*0.25)));
+    if(reduce) rp = 1;
+    hdraw.style.strokeDashoffset = 1140 * (1 - rp);
+    vdraw.style.strokeDashoffset = 100 * (1 - rp);
+    steps.forEach(function(s, i){ s.classList.toggle("lit", rp >= (i === 0 ? 0.02 : i/3 + 0.02)); });
+    /* parallax */
+    if(!reduce && para){ var pr = para.parentNode.getBoundingClientRect(); if(pr.bottom > 0 && pr.top < vh){ var k = (pr.top + pr.height/2 - vh/2) / vh; para.style.transform = "translate3d(0," + (-6 + k*-6) + "%,0)"; } }
+    ticking = false;
+  }
+  window.addEventListener("scroll", function(){ if(!ticking){ ticking = true; requestAnimationFrame(onScroll); } }, {passive:true});
+  window.addEventListener("resize", function(){ setHdrB(); onScroll(); });
+  onScroll();
+
+  /* hero entrance */
+  requestAnimationFrame(function(){ requestAnimationFrame(function(){ root.classList.add("loaded"); }); });
+})();
+</script>
+<style>[data-anchor-target]:focus{outline:none}</style>
+<script>
+/* smooth anchor scrolling in JS (keeps programmatic scrolling instant so scroll-reveal is never skipped) */
+(function(){
+  var rm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.addEventListener("click", function(e){
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest && e.target.closest('a[href^="#"]'); if (!a) return;
+    var h = a.getAttribute("href"); if (h.length < 2) return;
+    var t = document.getElementById(decodeURIComponent(h.slice(1))); if (!t) return;
+    e.preventDefault();
+    t.scrollIntoView({behavior: rm ? "auto" : "smooth", block: "start"});
+    if (history.pushState) history.pushState(null, "", h);
+    if (!t.hasAttribute("tabindex") && !/^(A|BUTTON|INPUT|SELECT|TEXTAREA)$/.test(t.tagName)) { t.setAttribute("tabindex", "-1"); t.setAttribute("data-anchor-target", ""); }
+    t.focus({preventScroll: true});
+  });
+})();
+</script>
+</body>
+</html>
